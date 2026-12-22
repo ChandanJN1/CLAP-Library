@@ -2,7 +2,7 @@ name: CLAP CI
 
 on:
   push:
-    branches: [ main, Chandan2 ]
+    branches: [ main, Chandan2, Chandan11 ]
 
   pull_request:
     branches: [ main ]
